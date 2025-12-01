@@ -42,13 +42,11 @@
 <p align="justify">
   The hardware used in the project includes:
   
-  <strong>Arduino UNO Basic Kit:</strong>
-  - Arduino UNO  
-  - Protoboard  
-  - Resistors  
-  - Button  
-
-  <strong>Additional components:</strong>
+  - Arduino UNO Basic Kit:
+    - Arduino UNO  
+    - Protoboard  
+    - Resistors  
+    - Button
   - BME280 (temperature, humidity, and pressure sensor)  
   - 5539 LDR (illumination sensor)
 </p>
